@@ -1,0 +1,26 @@
+{
+  "name": "gaku-ai",
+  "version": "1.0.0",
+  "description": "eBay輸出のリサーチを自動化し、利益率の高い商品の発見から出品までを支援するAIシステムを作る。",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gakuhunting-ai/Gaku-AI.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gakuhunting-ai/Gaku-AI/issues"
+  },
+  "homepage": "https://github.com/gakuhunting-ai/Gaku-AI#readme",
+  "dependencies": {
+    "playwright": "^1.61.1"
+  }
+}
